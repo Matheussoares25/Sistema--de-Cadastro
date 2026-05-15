@@ -1,5 +1,5 @@
 Sistema de Cadastro de Alunos em C#
-*Sobre o Projeto*
+Sobre o Projeto:
 
 Este projeto é um sistema de gerenciamento de alunos desenvolvido em C# Console Application utilizando MySQL como banco de dados.
 
@@ -17,5 +17,5 @@ C#
 MySQL
 Biblioteca MySql.Data
 
-*Pacotes Necessários*
+*Pacotes Necessários*:
 Install-Package MySql.Data
